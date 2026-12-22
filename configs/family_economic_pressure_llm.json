@@ -1,0 +1,14 @@
+{
+  "end": 3,
+  "n_students": 5,
+  "n_staff": 1,
+  "seed": 11,
+  "scenario": "family_economic_pressure",
+  "family_pressure_level": 0.5,
+  "driver": "llm",
+  "specialized_driver": "llm",
+  "model_provider": "local",
+  "model_id": "qwen3.8-27b",
+  "max_model_calls": 100,
+  "periods_per_day": 1
+}

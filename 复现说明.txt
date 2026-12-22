@@ -1,0 +1,9 @@
+校园流言扩散的图遍历优化与多进程仿真
+解压后从包含 pyproject.toml 的目录执行。性能实验使用 Python 3.12 或更新版本的标准库。
+PYTHONPATH=src python -m campus_sim.rumor_benchmark runs/rumor-repro
+正式数据见 runs/rumor-benchmark。每次复现使用新的输出目录。
+校园场景需在 Linux 环境安装项目与 pyproject.toml 中指定的 Society0 依赖。
+python -m pip install -e .
+campus-sim run --config case.json --seed 11 --days 5 --output runs/case-repro
+campus-sim trajectory-report runs/case-repro
+实际案例输出节选见 results/case。

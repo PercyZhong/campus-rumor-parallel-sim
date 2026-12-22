@@ -1,0 +1,5 @@
+{
+  "base_url": "http://172.21.238.21:8002/v1",
+  "model": "qwen3.8-27b",
+  "enable_thinking": false
+}

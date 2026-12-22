@@ -1,0 +1,1 @@
+{"scenario":"rumor_spread","n_students":10,"class_size":5,"rumor_spread_level":0.65,"network_config":{"topology":"campus","dorm_size":4,"club_count":3,"cross_class_friends":1}}

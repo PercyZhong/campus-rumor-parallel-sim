@@ -1,0 +1,18 @@
+{
+  "start": 1,
+  "end": 2,
+  "n_students": 5,
+  "n_staff": 1,
+  "seed": 11,
+  "condition": "baseline",
+  "scenario": "support_access",
+  "periods_per_day": 3,
+  "driver": "llm",
+  "model_provider": "local",
+  "model_id": "qwen3.8-27b",
+  "max_model_calls": 100,
+  "game_master": "llm",
+  "gm_max_calls": 4,
+  "gm_max_output_tokens": 2048,
+  "gm_request_timeout": 180
+}

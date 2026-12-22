@@ -1,0 +1,56 @@
+.campus-replay{margin:1.2rem 0;border:1px solid #dce5ef;border-radius:12px;padding:1rem;background:#f8fbf9}
+.campus-replay h3,.campus-replay h4{margin:.4rem 0 .7rem}
+.replay-controls{display:flex;align-items:center;flex-wrap:wrap;gap:.35rem}
+.replay-controls button{margin:0}.replay-controls button:disabled{opacity:.45;cursor:default}
+.replay-live-status{margin:.7rem 0;padding:.7rem;background:#eaf4ef;border-radius:8px}.replay-live-status progress{display:block;width:100%;height:1rem;accent-color:#146657}.replay-live-status small{display:block;margin-top:.4rem}
+.replay-time{display:flex;align-items:center;gap:1rem;margin:1rem 0}.replay-time input{flex:1;min-width:80px;accent-color:#146657}.replay-time output{min-width:10em;font-weight:600}
+.replay-options{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem}.replay-options select{max-width:100%}
+.replay-chart{overflow-x:auto;margin:.7rem 0}.replay-chart svg{display:block;width:100%;font:15px system-ui,sans-serif}
+.replay-action-mark{cursor:pointer}
+.replay-action-mark:focus-visible{outline:none}
+.replay-action-ring{fill:#fff8ef;stroke:#a95018;stroke-width:2}
+.replay-action-mark:focus-visible .replay-action-ring,.replay-action-mark[aria-pressed=true] .replay-action-ring{fill:#ffe2be;stroke-width:3}
+.replay-action-key{display:block;color:var(--wb-muted);margin:.3rem 0 .7rem}
+.replay-action-details{border:1px solid #ead9c8;background:#fffcf7;border-radius:8px;padding:.75rem;margin:.5rem 0 1rem}
+.replay-action-details h4,.replay-action-details p{margin:0 0 .5rem}
+.replay-action-groups{display:grid;gap:.4rem}
+.replay-action-groups ul{margin:.4rem 0;padding-inline-start:1.5rem;overflow-wrap:anywhere}
+.replay-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;margin-top:1rem}
+.replay-network{overflow:auto;max-height:520px;border:1px solid #dce5ef;border-radius:8px;background:white}.replay-network svg{display:block;min-width:480px;width:100%}
+.replay-network [role=button]{cursor:pointer}.replay-network [role=button]:focus{outline:none;filter:drop-shadow(0 0 3px #146657)}
+.replay-state table{font-size:.9rem}.replay-legend,.replay-note{display:block;font-size:.85rem;color:#526279;line-height:1.6}
+.replay-note{margin:.6rem 0}.replay-warning{color:#805619;background:#fff5dc;padding:.55rem .7rem;border-radius:6px}
+@media(max-width:760px){.replay-grid{grid-template-columns:1fr}.replay-time{gap:.4rem}.replay-time output{min-width:8em}.campus-replay{padding:.7rem}}
+.replay-header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.18rem 1rem;align-items:center}
+.replay-header h3{margin:0;font-size:.9rem;color:#425775}
+.replay-question{margin:.25rem 0;font-size:1.45rem;font-weight:690;grid-row:2}
+.replay-primary-metric{grid-column:2;grid-row:1/3;border-left:3px solid #146657;padding:.25rem .8rem;display:grid;gap:.2rem}
+.replay-primary-metric strong{font-size:1.3rem;font-variant-numeric:tabular-nums;color:#146657}
+.replay-primary-metric small{color:#425775}
+.replay-layout{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);grid-template-areas:"world feed" "timeline feed";gap:.8rem;margin-top:.7rem}
+.replay-world{grid-area:world;min-width:0}
+.replay-world-title{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .75rem}
+.replay-world-title h4{margin-right:auto}
+.replay-world-title label,.replay-world-title select{max-width:100%}
+.replay-network{max-height:350px;min-height:190px}
+.replay-feed{grid-area:feed;min-width:0;max-height:465px;overflow:auto;border:1px solid #dce5ef;border-radius:8px;background:white;padding:.7rem}
+.replay-event{border-top:1px solid #e3eaf2;padding:.55rem 0;overflow-wrap:anywhere}
+.replay-event small{display:block;color:#425775}
+.replay-event .replay-event-select{display:block;max-width:100%;margin:.2rem 0;padding:.2rem .3rem;text-align:left;border:none;background:transparent;color:#164984;font-weight:650;overflow-wrap:anywhere}
+.replay-event summary{font-size:.82rem}
+.replay-event p{font-size:.82rem;margin:.2rem 0}
+.replay-transport{grid-area:timeline;min-width:0}
+.replay-transport .replay-time{margin:.5rem 0}
+.replay-secondary{margin-top:.6rem}
+.wb-research-question{font-size:1.35rem;font-weight:690;color:#164984;margin:.2rem 0 .9rem}
+@media(max-width:850px){
+  .replay-layout{grid-template-columns:minmax(0,1fr);grid-template-areas:"world" "timeline" "feed"}
+  .replay-network{max-height:310px}
+  .replay-feed{max-height:300px}
+}
+@media(max-width:480px){
+  .replay-header{grid-template-columns:minmax(0,1fr)}
+  .replay-primary-metric{grid-row:auto;grid-column:1;font-size:.9rem}
+  .replay-question{font-size:1.2rem}
+}
+.replay-legend{margin-top:.35rem}.replay-legend summary{width:max-content;min-height:0;background:transparent;padding:.2rem .35rem}

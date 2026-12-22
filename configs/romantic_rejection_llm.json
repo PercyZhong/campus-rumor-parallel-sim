@@ -1,0 +1,15 @@
+{
+  "scenario": "romantic_rejection",
+  "driver": "llm",
+  "specialized_driver": "llm",
+  "model_provider": "local",
+  "model_id": "qwen3.8-27b",
+  "model_base_url": "http://172.21.238.21:8002/v1",
+  "model_enable_thinking": false,
+  "max_model_calls": 200,
+  "n_students": 5,
+  "n_staff": 1,
+  "end": 3,
+  "seed": 11,
+  "game_master": "off"
+}

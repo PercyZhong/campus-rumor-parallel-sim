@@ -1,0 +1,2200 @@
+{
+  "schema_version": 1,
+  "run_id": "fca110659231444f9947d99f21c56178",
+  "status": "complete_steps_only",
+  "complete_steps": 5,
+  "scenario_git": "9ce21302fc3bb1df9d23739ebb1974ea0b3d40ea",
+  "society0_git": "6ba4a6284a8830491cf326fe9840c48c96c742fb",
+  "config_sha256": "2f7c3a1f7466b587f2f44646c3922478c5e233ed45577c6fe2be1a2ed1aacbea",
+  "condition": "baseline",
+  "seed": 11,
+  "n_students": 10,
+  "n_staff": 2,
+  "network": {
+    "version": "campus-network-v1",
+    "settings": {
+      "topology": "campus",
+      "dorm_size": 4,
+      "club_count": 3,
+      "cross_class_friends": 1,
+      "formation_contacts": 2,
+      "estrangement_days": 7,
+      "daily_decay": 0.015,
+      "support_recontact_days": 7
+    },
+    "class_size": 5,
+    "opportunity_edges": 26,
+    "isolated_students": 0,
+    "mean_degree": 5.2,
+    "cross_class_edges": 13,
+    "persona_action_distributions": [
+      {
+        "template": "coping_preference:0",
+        "action_status_counts": {
+          "request:completed": 1,
+          "accept_support:completed": 1,
+          "request:rejected": 1,
+          "attend:completed": 1,
+          "peer:completed": 1
+        },
+        "n_action_records": 5,
+        "n_students": 1
+      },
+      {
+        "template": "coping_preference:1",
+        "action_status_counts": {
+          "request:completed": 2,
+          "peer:completed": 7,
+          "attend:completed": 7,
+          "accept_support:completed": 2,
+          "rest:completed": 4,
+          "request:rejected": 3
+        },
+        "n_action_records": 25,
+        "n_students": 5
+      },
+      {
+        "template": "coping_preference:2",
+        "action_status_counts": {
+          "attend:completed": 8,
+          "request:completed": 1,
+          "accept_support:rejected": 1,
+          "accept_support:completed": 1,
+          "peer:completed": 2,
+          "request:rejected": 1,
+          "rest:completed": 1
+        },
+        "n_action_records": 15,
+        "n_students": 3
+      },
+      {
+        "template": "coping_preference:3",
+        "action_status_counts": {
+          "attend:completed": 3,
+          "request:completed": 1,
+          "accept_support:completed": 1
+        },
+        "n_action_records": 5,
+        "n_students": 1
+      },
+      {
+        "template": "learning_history:1",
+        "action_status_counts": {
+          "attend:completed": 5,
+          "peer:completed": 2,
+          "rest:completed": 3
+        },
+        "n_action_records": 10,
+        "n_students": 2
+      },
+      {
+        "template": "learning_history:2",
+        "action_status_counts": {
+          "attend:completed": 7,
+          "request:completed": 4,
+          "peer:completed": 6,
+          "accept_support:completed": 4,
+          "request:rejected": 4
+        },
+        "n_action_records": 25,
+        "n_students": 5
+      },
+      {
+        "template": "learning_history:3",
+        "action_status_counts": {
+          "attend:completed": 7,
+          "request:completed": 1,
+          "rest:completed": 2,
+          "accept_support:rejected": 1,
+          "accept_support:completed": 1,
+          "peer:completed": 2,
+          "request:rejected": 1
+        },
+        "n_action_records": 15,
+        "n_students": 3
+      },
+      {
+        "template": "self_view:0",
+        "action_status_counts": {
+          "request:completed": 2,
+          "attend:completed": 5,
+          "accept_support:completed": 2,
+          "rest:completed": 2,
+          "request:rejected": 3,
+          "peer:completed": 1
+        },
+        "n_action_records": 15,
+        "n_students": 3
+      },
+      {
+        "template": "self_view:1",
+        "action_status_counts": {
+          "attend:completed": 5,
+          "request:completed": 1,
+          "peer:completed": 4,
+          "accept_support:rejected": 1,
+          "accept_support:completed": 1,
+          "rest:completed": 2,
+          "request:rejected": 1
+        },
+        "n_action_records": 15,
+        "n_students": 3
+      },
+      {
+        "template": "self_view:2",
+        "action_status_counts": {
+          "attend:completed": 4,
+          "peer:completed": 4,
+          "request:completed": 1,
+          "accept_support:completed": 1
+        },
+        "n_action_records": 10,
+        "n_students": 2
+      },
+      {
+        "template": "self_view:3",
+        "action_status_counts": {
+          "attend:completed": 5,
+          "request:completed": 1,
+          "accept_support:completed": 1,
+          "request:rejected": 1,
+          "rest:completed": 1,
+          "peer:completed": 1
+        },
+        "n_action_records": 10,
+        "n_students": 2
+      },
+      {
+        "template": "social_style:0",
+        "action_status_counts": {
+          "peer:completed": 4,
+          "attend:completed": 1
+        },
+        "n_action_records": 5,
+        "n_students": 1
+      },
+      {
+        "template": "social_style:1",
+        "action_status_counts": {
+          "attend:completed": 3,
+          "peer:completed": 2
+        },
+        "n_action_records": 5,
+        "n_students": 1
+      },
+      {
+        "template": "social_style:2",
+        "action_status_counts": {
+          "attend:completed": 8,
+          "request:completed": 2,
+          "accept_support:completed": 2,
+          "request:rejected": 1,
+          "rest:completed": 1,
+          "peer:completed": 1
+        },
+        "n_action_records": 15,
+        "n_students": 3
+      },
+      {
+        "template": "social_style:3",
+        "action_status_counts": {
+          "request:completed": 3,
+          "attend:completed": 7,
+          "peer:completed": 3,
+          "accept_support:completed": 3,
+          "rest:completed": 4,
+          "accept_support:rejected": 1,
+          "request:rejected": 4
+        },
+        "n_action_records": 25,
+        "n_students": 5
+      }
+    ],
+    "memory_conditioned_requests": [],
+    "transitions": [
+      {
+        "event_id": "event:196",
+        "day": 3,
+        "actor": "s000",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 2,
+          "source_refs": [
+            "event:112",
+            "event:114",
+            "event:116"
+          ],
+          "sources": [
+            "s002",
+            "s003",
+            "s004"
+          ]
+        }
+      },
+      {
+        "event_id": "event:199",
+        "day": 3,
+        "actor": "s001",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 2,
+          "source_refs": [
+            "event:112"
+          ],
+          "sources": [
+            "s002"
+          ]
+        }
+      },
+      {
+        "event_id": "event:202",
+        "day": 3,
+        "actor": "s002",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 2,
+          "source_refs": [
+            "event:114"
+          ],
+          "sources": [
+            "s003"
+          ]
+        }
+      },
+      {
+        "event_id": "event:205",
+        "day": 3,
+        "actor": "s003",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 2,
+          "source_refs": [
+            "event:112",
+            "event:116"
+          ],
+          "sources": [
+            "s002",
+            "s004"
+          ]
+        }
+      },
+      {
+        "event_id": "event:208",
+        "day": 3,
+        "actor": "s004",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 2,
+          "source_refs": [
+            "event:114"
+          ],
+          "sources": [
+            "s003"
+          ]
+        }
+      },
+      {
+        "event_id": "event:211",
+        "day": 3,
+        "actor": "s005",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 2,
+          "source_refs": [
+            "event:112",
+            "event:114",
+            "event:116"
+          ],
+          "sources": [
+            "s002",
+            "s003",
+            "s004"
+          ]
+        }
+      },
+      {
+        "event_id": "event:214",
+        "day": 3,
+        "actor": "s006",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 2,
+          "source_refs": [
+            "event:114",
+            "event:116"
+          ],
+          "sources": [
+            "s003",
+            "s004"
+          ]
+        }
+      },
+      {
+        "event_id": "event:217",
+        "day": 3,
+        "actor": "s007",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 2,
+          "source_refs": [
+            "event:116"
+          ],
+          "sources": [
+            "s004"
+          ]
+        }
+      },
+      {
+        "event_id": "event:222",
+        "day": 3,
+        "actor": "s009",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 2,
+          "source_refs": [
+            "event:116"
+          ],
+          "sources": [
+            "s004"
+          ]
+        }
+      },
+      {
+        "event_id": "event:239",
+        "day": 3,
+        "actor": "s004",
+        "action": "relationship_decay",
+        "detail": {
+          "after": 0.585,
+          "basis": "inactivity",
+          "before": 0.6,
+          "last_contact_day": 1,
+          "partner": "s007"
+        }
+      },
+      {
+        "event_id": "event:240",
+        "day": 3,
+        "actor": "s004",
+        "action": "relationship_decay",
+        "detail": {
+          "after": 0.575,
+          "basis": "inactivity",
+          "before": 0.59,
+          "last_contact_day": 1,
+          "partner": "s009"
+        }
+      },
+      {
+        "event_id": "event:293",
+        "day": 4,
+        "actor": "s000",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 3,
+          "source_refs": [
+            "event:200",
+            "event:203"
+          ],
+          "sources": [
+            "s001",
+            "s002"
+          ]
+        }
+      },
+      {
+        "event_id": "event:296",
+        "day": 4,
+        "actor": "s001",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 3,
+          "source_refs": [
+            "event:197",
+            "event:203"
+          ],
+          "sources": [
+            "s000",
+            "s002"
+          ]
+        }
+      },
+      {
+        "event_id": "event:299",
+        "day": 4,
+        "actor": "s002",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 3,
+          "source_refs": [
+            "event:197",
+            "event:200"
+          ],
+          "sources": [
+            "s000",
+            "s001"
+          ]
+        }
+      },
+      {
+        "event_id": "event:302",
+        "day": 4,
+        "actor": "s003",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 3,
+          "source_refs": [
+            "event:197",
+            "event:203"
+          ],
+          "sources": [
+            "s000",
+            "s002"
+          ]
+        }
+      },
+      {
+        "event_id": "event:305",
+        "day": 4,
+        "actor": "s004",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 3,
+          "source_refs": [
+            "event:197"
+          ],
+          "sources": [
+            "s000"
+          ]
+        }
+      },
+      {
+        "event_id": "event:308",
+        "day": 4,
+        "actor": "s005",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 3,
+          "source_refs": [
+            "event:197",
+            "event:203"
+          ],
+          "sources": [
+            "s000",
+            "s002"
+          ]
+        }
+      },
+      {
+        "event_id": "event:313",
+        "day": 4,
+        "actor": "s007",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 3,
+          "source_refs": [
+            "event:197",
+            "event:200"
+          ],
+          "sources": [
+            "s000",
+            "s001"
+          ]
+        }
+      },
+      {
+        "event_id": "event:316",
+        "day": 4,
+        "actor": "s008",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 3,
+          "source_refs": [
+            "event:197",
+            "event:200"
+          ],
+          "sources": [
+            "s000",
+            "s001"
+          ]
+        }
+      },
+      {
+        "event_id": "event:319",
+        "day": 4,
+        "actor": "s009",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 3,
+          "source_refs": [
+            "event:200"
+          ],
+          "sources": [
+            "s001"
+          ]
+        }
+      },
+      {
+        "event_id": "event:337",
+        "day": 4,
+        "actor": "s004",
+        "action": "relationship_decay",
+        "detail": {
+          "after": 0.585,
+          "basis": "inactivity",
+          "before": 0.6,
+          "last_contact_day": 2,
+          "partner": "s005"
+        }
+      },
+      {
+        "event_id": "event:338",
+        "day": 4,
+        "actor": "s004",
+        "action": "relationship_decay",
+        "detail": {
+          "after": 0.57,
+          "basis": "inactivity",
+          "before": 0.585,
+          "last_contact_day": 1,
+          "partner": "s007"
+        }
+      },
+      {
+        "event_id": "event:339",
+        "day": 4,
+        "actor": "s004",
+        "action": "relationship_decay",
+        "detail": {
+          "after": 0.56,
+          "basis": "inactivity",
+          "before": 0.575,
+          "last_contact_day": 1,
+          "partner": "s009"
+        }
+      },
+      {
+        "event_id": "event:396",
+        "day": 5,
+        "actor": "s000",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 4,
+          "source_refs": [
+            "event:309"
+          ],
+          "sources": [
+            "s005"
+          ]
+        }
+      },
+      {
+        "event_id": "event:399",
+        "day": 5,
+        "actor": "s001",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 4,
+          "source_refs": [
+            "event:320"
+          ],
+          "sources": [
+            "s009"
+          ]
+        }
+      },
+      {
+        "event_id": "event:402",
+        "day": 5,
+        "actor": "s002",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 4,
+          "source_refs": [
+            "event:309"
+          ],
+          "sources": [
+            "s005"
+          ]
+        }
+      },
+      {
+        "event_id": "event:405",
+        "day": 5,
+        "actor": "s003",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 4,
+          "source_refs": [
+            "event:309"
+          ],
+          "sources": [
+            "s005"
+          ]
+        }
+      },
+      {
+        "event_id": "event:408",
+        "day": 5,
+        "actor": "s004",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 4,
+          "source_refs": [
+            "event:309",
+            "event:320"
+          ],
+          "sources": [
+            "s005",
+            "s009"
+          ]
+        }
+      },
+      {
+        "event_id": "event:411",
+        "day": 5,
+        "actor": "s005",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 4,
+          "source_refs": [
+            "event:320"
+          ],
+          "sources": [
+            "s009"
+          ]
+        }
+      },
+      {
+        "event_id": "event:414",
+        "day": 5,
+        "actor": "s006",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 4,
+          "source_refs": [
+            "event:309",
+            "event:320"
+          ],
+          "sources": [
+            "s005",
+            "s009"
+          ]
+        }
+      },
+      {
+        "event_id": "event:419",
+        "day": 5,
+        "actor": "s008",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 4,
+          "source_refs": [
+            "event:320"
+          ],
+          "sources": [
+            "s009"
+          ]
+        }
+      },
+      {
+        "event_id": "event:422",
+        "day": 5,
+        "actor": "s009",
+        "action": "rumor_correction_received",
+        "detail": {
+          "basis": "prior_recorded_correction_on_contact_edge",
+          "source_day": 4,
+          "source_refs": [
+            "event:309"
+          ],
+          "sources": [
+            "s005"
+          ]
+        }
+      },
+      {
+        "event_id": "event:442",
+        "day": 5,
+        "actor": "s004",
+        "action": "relationship_decay",
+        "detail": {
+          "after": 0.57,
+          "basis": "inactivity",
+          "before": 0.585,
+          "last_contact_day": 2,
+          "partner": "s005"
+        }
+      },
+      {
+        "event_id": "event:443",
+        "day": 5,
+        "actor": "s004",
+        "action": "relationship_decay",
+        "detail": {
+          "after": 0.572,
+          "basis": "inactivity",
+          "before": 0.587,
+          "last_contact_day": 3,
+          "partner": "s006"
+        }
+      },
+      {
+        "event_id": "event:444",
+        "day": 5,
+        "actor": "s004",
+        "action": "relationship_decay",
+        "detail": {
+          "after": 0.542,
+          "basis": "inactivity",
+          "before": 0.557,
+          "last_contact_day": 1,
+          "partner": "s007"
+        }
+      },
+      {
+        "event_id": "event:445",
+        "day": 5,
+        "actor": "s004",
+        "action": "relationship_decay",
+        "detail": {
+          "after": 0.532,
+          "basis": "inactivity",
+          "before": 0.547,
+          "last_contact_day": 1,
+          "partner": "s009"
+        }
+      }
+    ],
+    "daily_active_relationships": [
+      {
+        "day": 1,
+        "count": 0
+      },
+      {
+        "day": 2,
+        "count": 0
+      },
+      {
+        "day": 3,
+        "count": 0
+      },
+      {
+        "day": 4,
+        "count": 0
+      },
+      {
+        "day": 5,
+        "count": 0
+      }
+    ],
+    "formed_events": 0,
+    "estranged_events": 0,
+    "interpretation": "模板分组为观察性描述；人口状态、经历及模型采样也可能造成组间差异。",
+    "initial_network_source": "recorded_initialization"
+  },
+  "class_size": 5,
+  "class_count": 2,
+  "class_roster": [
+    {
+      "class_id": "class-000",
+      "teacher_id": "t000",
+      "committee_id": "s000",
+      "students": [
+        "s000",
+        "s001",
+        "s002",
+        "s003",
+        "s004"
+      ]
+    },
+    {
+      "class_id": "class-001",
+      "teacher_id": "t001",
+      "committee_id": "s005",
+      "students": [
+        "s005",
+        "s006",
+        "s007",
+        "s008",
+        "s009"
+      ]
+    }
+  ],
+  "teacher_count": 2,
+  "teacher_model_decision_count": 0,
+  "adviser_model_decision_count": 0,
+  "social_model_decision_count": 0,
+  "specialized_model_decision_count": 0,
+  "bullying_model_decision_count": 0,
+  "family_model_decision_count": 0,
+  "romantic_response_model_decision_count": 0,
+  "romantic_coping_model_decision_count": 0,
+  "refusal_teacher_model_decision_count": 0,
+  "refusal_peer_model_decision_count": 0,
+  "refusal_avoid_model_decision_count": 0,
+  "refusal_not_applicable_stage_slots": null,
+  "romantic_not_applicable_stage_slots": null,
+  "specialized_not_applicable_actor_days": null,
+  "specialized_not_applicable_student_days": null,
+  "peer_pressure_model_decision_count": 0,
+  "rumor_model_decision_count": 0,
+  "specialized_decision_prompt": null,
+  "specialized_driver": "rule",
+  "social_decision_prompt": null,
+  "committee_count": 2,
+  "academic_check_in_count": 6,
+  "peer_support_offer_count": 7,
+  "peer_support_accepted_count": 4,
+  "professional_referral_offer_count": 1,
+  "requested_count": 5,
+  "requested_denominator": 10,
+  "supported_count": 5,
+  "supported_denominator": 10,
+  "completed_wait_count": 5,
+  "completed_wait_mean_days": 1.2,
+  "pending_count": 0,
+  "pending_wait_excluded": 0,
+  "low_connection_7d_count": 0,
+  "low_connection_denominator": 10,
+  "stress_distribution": {
+    "min": 0.37065,
+    "mean": 0.5269587,
+    "max": 0.686129,
+    "bins_0_to_1_by_0_2": [
+      0,
+      1,
+      6,
+      3,
+      0
+    ]
+  },
+  "initial_groups": {
+    "lower": {
+      "n": 9,
+      "supported": 5,
+      "support_rate": 0.5555555555555556
+    },
+    "higher": {
+      "n": 1,
+      "supported": 0,
+      "support_rate": 0.0
+    }
+  },
+  "action_counts": {
+    "scenario_trigger:completed": 59,
+    "staff_shift:completed": 10,
+    "teacher_review:completed": 10,
+    "committee_check_in:completed": 10,
+    "support_observation:recorded": 50,
+    "attend:completed": 19,
+    "study_group:completed": 4,
+    "request:completed": 5,
+    "peer_invitation:completed": 10,
+    "peer_response:accepted": 10,
+    "peer:completed": 10,
+    "rumor_exposure:seen": 37,
+    "rumor_response:share": 14,
+    "rumor_exposure:none": 13,
+    "rumor_response:none": 13,
+    "student_state:completed": 50,
+    "course_absence:completed": 31,
+    "peer_support_offer:declined": 3,
+    "accept_support:completed": 5,
+    "peer_support_offer:accepted": 4,
+    "rest:completed": 5,
+    "accept_support:rejected": 1,
+    "rumor_response:correct": 13,
+    "rumor_response:ignore": 10,
+    "academic_check_in:completed": 6,
+    "request:rejected": 5,
+    "professional_referral_offer:offered": 1,
+    "referral_information:received": 1,
+    "rumor_correction_received:completed": 27,
+    "relationship_decay:completed": 9
+  },
+  "intervention_delivery_count": 0,
+  "intervention_reached_students": 0,
+  "intervention_exposure_student_days": 0,
+  "intervention_information_student_days": 0,
+  "intervention_access_student_days": 0,
+  "model_decision_count": 0,
+  "action_selection_counts": {
+    "attend": 0,
+    "rest": 0,
+    "peer": 0,
+    "request": 0,
+    "accept_support": 0
+  },
+  "action_selection_rates": {
+    "attend": null,
+    "rest": null,
+    "peer": null,
+    "request": null,
+    "accept_support": null
+  },
+  "peer_dialogue_completed": 10,
+  "peer_dialogue_llm_completed": 0,
+  "peer_dialogue_valid_count": 0,
+  "peer_dialogue_valid_rate": null,
+  "peer_invitation_count": 10,
+  "peer_response_counts": {
+    "accepted": 10
+  },
+  "peer_delayed_response_count": 0,
+  "peer_callback_count": 0,
+  "peer_delayed_dialogue_count": 0,
+  "peer_acceptance_rate": 1.0,
+  "peer_dialogue_completion_rate": 1.0,
+  "relationship_contacts_formed": 10,
+  "relationship_repeat_contacts": 0,
+  "relationship_type_counts": {
+    "roommate": 5,
+    "club_member": 2,
+    "study_partner": 2,
+    "friend": 1
+  },
+  "relationship_mean_strength": 0.5869,
+  "scenario_trigger_events": 59,
+  "long_term_state_means": {
+    "academic_engagement": 0.6195386,
+    "self_efficacy": 0.5645647,
+    "belonging": 0.4699001,
+    "help_seeking_belief": 0.6213648,
+    "social_avoidance": 0.3562684
+  },
+  "long_term_memory": {
+    "students_with_partner_traces": 9,
+    "retained_partner_traces": 20,
+    "action_counts": {
+      "accept_support": 5,
+      "attend": 19,
+      "course_absence": 31,
+      "peer": 20,
+      "peer_response": 10,
+      "request": 5,
+      "rest": 5,
+      "peer_invitation": 10
+    },
+    "event_types": [
+      "academic_setback",
+      "support_success"
+    ],
+    "students_with_event_memory": 10
+  },
+  "trajectory_action_transitions": 26,
+  "trajectory_transition_matrix": {
+    "attend": {
+      "attend": 8,
+      "rest": 4,
+      "peer": 3,
+      "request": 2,
+      "accept_support": 0
+    },
+    "rest": {
+      "attend": 1,
+      "rest": 1,
+      "peer": 1,
+      "request": 0,
+      "accept_support": 0
+    },
+    "peer": {
+      "attend": 3,
+      "rest": 0,
+      "peer": 3,
+      "request": 0,
+      "accept_support": 0
+    },
+    "request": {
+      "attend": 3,
+      "rest": 0,
+      "peer": 0,
+      "request": 1,
+      "accept_support": 5
+    },
+    "accept_support": {
+      "attend": 0,
+      "rest": 0,
+      "peer": 1,
+      "request": 3,
+      "accept_support": 1
+    }
+  },
+  "trajectory_longest_same_action_streak": 4,
+  "trajectory_observed_students": 10,
+  "peer_relationships_unique": 10,
+  "peer_repeat_contacts": 0,
+  "peer_repeat_contact_rate": 0.0,
+  "trajectory_profiles": {
+    "window_days": 7,
+    "window_start": 1,
+    "window_end": 5,
+    "eligible_students": 0,
+    "trajectory_type_counts": {
+      "insufficient_observation": 10
+    },
+    "isolation_status_counts": {
+      "insufficient_observation": 10
+    }
+  },
+  "support_window_metrics": {
+    "window_days": 3,
+    "request_before_eligible_students": 1,
+    "request_before_censored_students": 4,
+    "request_before_action_counts": {
+      "attend": 3,
+      "rest": 0,
+      "peer": 0,
+      "request": 0,
+      "accept_support": 0
+    },
+    "request_after_eligible_students": 4,
+    "request_after_censored_students": 1,
+    "request_after_action_counts": {
+      "attend": 2,
+      "rest": 0,
+      "peer": 1,
+      "request": 4,
+      "accept_support": 5
+    },
+    "support_after_eligible_students": 3,
+    "support_after_censored_students": 2,
+    "support_after_action_counts": {
+      "attend": 3,
+      "rest": 0,
+      "peer": 2,
+      "request": 4,
+      "accept_support": 0
+    }
+  },
+  "support_recovery_metrics": {
+    "window_days": 3,
+    "supported_students": 5,
+    "observed_students": 3,
+    "censored_students": 2,
+    "missing_snapshot_students": 0,
+    "mean_change": {
+      "stress": 0.10266933333333332,
+      "mood": 0.008759333333333341,
+      "connection": 0.0005053333333333391
+    }
+  },
+  "course_exposure_metrics": {
+    "attendance_events": 19,
+    "context_recorded_events": 19,
+    "context_missing_events": 0,
+    "unique_courses": 8,
+    "unique_venues": 4,
+    "students_with_attendance": 10,
+    "students_with_recorded_context": 10,
+    "by_student": {
+      "s000": {
+        "attendance_days": 3,
+        "recorded_contexts": 3,
+        "unique_courses": 3,
+        "unique_venues": 2
+      },
+      "s001": {
+        "attendance_days": 4,
+        "recorded_contexts": 4,
+        "unique_courses": 4,
+        "unique_venues": 3
+      },
+      "s002": {
+        "attendance_days": 3,
+        "recorded_contexts": 3,
+        "unique_courses": 3,
+        "unique_venues": 2
+      },
+      "s003": {
+        "attendance_days": 1,
+        "recorded_contexts": 1,
+        "unique_courses": 1,
+        "unique_venues": 1
+      },
+      "s004": {
+        "attendance_days": 1,
+        "recorded_contexts": 1,
+        "unique_courses": 1,
+        "unique_venues": 1
+      },
+      "s005": {
+        "attendance_days": 3,
+        "recorded_contexts": 3,
+        "unique_courses": 3,
+        "unique_venues": 3
+      },
+      "s006": {
+        "attendance_days": 1,
+        "recorded_contexts": 1,
+        "unique_courses": 1,
+        "unique_venues": 1
+      },
+      "s007": {
+        "attendance_days": 1,
+        "recorded_contexts": 1,
+        "unique_courses": 1,
+        "unique_venues": 1
+      },
+      "s008": {
+        "attendance_days": 1,
+        "recorded_contexts": 1,
+        "unique_courses": 1,
+        "unique_venues": 1
+      },
+      "s009": {
+        "attendance_days": 1,
+        "recorded_contexts": 1,
+        "unique_courses": 1,
+        "unique_venues": 1
+      }
+    }
+  },
+  "campus_environment_metrics": {
+    "course_attendance_events": 19,
+    "course_rejected_attempts": 0,
+    "course_rejection_reasons": {},
+    "venue_usage": {
+      "building-1": 7,
+      "building-3": 1,
+      "building-4": 2,
+      "building-6": 9
+    },
+    "scheduled_course_sessions": 10,
+    "missed_scheduled_courses": 31,
+    "students_with_scheduled_absence": 10,
+    "longest_missed_course_streak": 4
+  },
+  "interaction_network_unique_edges": 15,
+  "interaction_network_edges_by_source": {
+    "peer": 10,
+    "class_contact": 6,
+    "study_group_copresence": 6,
+    "residence_copresence": 0,
+    "club_copresence": 0
+  },
+  "interaction_network_contacts_by_source": {
+    "peer": 10,
+    "class_contact": 9,
+    "study_group_copresence": 12,
+    "residence_copresence": 0,
+    "club_copresence": 0
+  },
+  "interaction_network_daily_change": [
+    {
+      "day": 1,
+      "contacts": 7,
+      "new_edges": 5,
+      "repeat_contacts": 2
+    },
+    {
+      "day": 2,
+      "contacts": 6,
+      "new_edges": 1,
+      "repeat_contacts": 5
+    },
+    {
+      "day": 3,
+      "contacts": 7,
+      "new_edges": 2,
+      "repeat_contacts": 5
+    },
+    {
+      "day": 4,
+      "contacts": 7,
+      "new_edges": 4,
+      "repeat_contacts": 3
+    },
+    {
+      "day": 5,
+      "contacts": 4,
+      "new_edges": 3,
+      "repeat_contacts": 1
+    }
+  ],
+  "trajectory_unique_peer_partners": 7,
+  "class_attendance_interactions": 9,
+  "study_group_events": 4,
+  "residence_presence_events": 5,
+  "club_copresence_events": 0,
+  "served_total": 5,
+  "network_calls": 0,
+  "paid_model_calls": 0,
+  "interpretation": "uncalibrated model-internal scenario result",
+  "driver": "rule",
+  "model_provider": null,
+  "model_id": null,
+  "model_base_url": null,
+  "model_enable_thinking": null,
+  "periods_per_day": 1,
+  "scenario": "rumor_spread",
+  "competition_intervention": "none",
+  "family_pressure_level": 0.5,
+  "romantic_rejection_probability": 0.5,
+  "school_refusal_strategy": "none",
+  "peer_pressure_level": 0.5,
+  "rumor_spread_level": 0.65,
+  "rumor_spread": {
+    "level": 0.65,
+    "target_count": 2,
+    "target_ids": [
+      "s004",
+      "s009"
+    ],
+    "exposure_count": 37,
+    "unique_reach": 10,
+    "unique_reach_rate": 1.0,
+    "transmission_count": 35,
+    "relationship_strength_change": -0.45499999999999996,
+    "transmission_examples": [
+      {
+        "day": 2,
+        "source": "s005",
+        "receiver": "s000"
+      },
+      {
+        "day": 2,
+        "source": "s000",
+        "receiver": "s001"
+      },
+      {
+        "day": 2,
+        "source": "s000",
+        "receiver": "s002"
+      },
+      {
+        "day": 2,
+        "source": "s000",
+        "receiver": "s003"
+      },
+      {
+        "day": 2,
+        "source": "s000",
+        "receiver": "s004"
+      },
+      {
+        "day": 2,
+        "source": "s000",
+        "receiver": "s005"
+      },
+      {
+        "day": 2,
+        "source": "s005",
+        "receiver": "s006"
+      },
+      {
+        "day": 2,
+        "source": "s000",
+        "receiver": "s007"
+      },
+      {
+        "day": 2,
+        "source": "s000",
+        "receiver": "s008"
+      },
+      {
+        "day": 2,
+        "source": "s005",
+        "receiver": "s009"
+      },
+      {
+        "day": 3,
+        "source": "s001",
+        "receiver": "s000"
+      },
+      {
+        "day": 3,
+        "source": "s000",
+        "receiver": "s001"
+      },
+      {
+        "day": 3,
+        "source": "s000",
+        "receiver": "s002"
+      },
+      {
+        "day": 3,
+        "source": "s000",
+        "receiver": "s003"
+      },
+      {
+        "day": 3,
+        "source": "s000",
+        "receiver": "s004"
+      },
+      {
+        "day": 3,
+        "source": "s000",
+        "receiver": "s005"
+      },
+      {
+        "day": 3,
+        "source": "s005",
+        "receiver": "s006"
+      },
+      {
+        "day": 3,
+        "source": "s000",
+        "receiver": "s007"
+      },
+      {
+        "day": 3,
+        "source": "s000",
+        "receiver": "s008"
+      },
+      {
+        "day": 3,
+        "source": "s001",
+        "receiver": "s009"
+      },
+      {
+        "day": 4,
+        "source": "s006",
+        "receiver": "s003"
+      },
+      {
+        "day": 4,
+        "source": "s006",
+        "receiver": "s004"
+      },
+      {
+        "day": 4,
+        "source": "s006",
+        "receiver": "s005"
+      },
+      {
+        "day": 4,
+        "source": "s006",
+        "receiver": "s007"
+      },
+      {
+        "day": 4,
+        "source": "s006",
+        "receiver": "s009"
+      },
+      {
+        "day": 5,
+        "source": "s003",
+        "receiver": "s000"
+      },
+      {
+        "day": 5,
+        "source": "s007",
+        "receiver": "s001"
+      },
+      {
+        "day": 5,
+        "source": "s003",
+        "receiver": "s002"
+      },
+      {
+        "day": 5,
+        "source": "s004",
+        "receiver": "s003"
+      },
+      {
+        "day": 5,
+        "source": "s003",
+        "receiver": "s004"
+      },
+      {
+        "day": 5,
+        "source": "s003",
+        "receiver": "s005"
+      },
+      {
+        "day": 5,
+        "source": "s003",
+        "receiver": "s006"
+      },
+      {
+        "day": 5,
+        "source": "s004",
+        "receiver": "s007"
+      },
+      {
+        "day": 5,
+        "source": "s007",
+        "receiver": "s008"
+      },
+      {
+        "day": 5,
+        "source": "s004",
+        "receiver": "s009"
+      }
+    ],
+    "response_counts": {
+      "share": 14,
+      "correct": 13,
+      "ignore": 10
+    },
+    "response_rates_among_exposed": {
+      "share": 0.3783783783783784,
+      "correct": 0.35135135135135137,
+      "ignore": 0.2702702702702703
+    },
+    "state_metrics": {
+      "loneliness": {
+        "initial_mean": 0.3699329,
+        "final_mean": 0.3919329,
+        "mean_change": 0.022000000000000002
+      },
+      "stress": {
+        "initial_mean": 0.4763222,
+        "final_mean": 0.5269587,
+        "mean_change": 0.05063650000000001
+      },
+      "self_esteem": {
+        "initial_mean": 0.5853335000000001,
+        "final_mean": 0.5538335,
+        "mean_change": -0.0315
+      },
+      "trust": {
+        "initial_mean": 0.5645557,
+        "final_mean": 0.5177557,
+        "mean_change": -0.04680000000000001
+      },
+      "belonging": {
+        "initial_mean": 0.48598669999999994,
+        "final_mean": 0.4699001,
+        "mean_change": -0.01608659999999999
+      }
+    },
+    "target_metrics": {
+      "loneliness": {
+        "initial_mean": 0.2063145,
+        "final_mean": 0.34631449999999997,
+        "mean_change": 0.14
+      },
+      "stress": {
+        "initial_mean": 0.4803845,
+        "final_mean": 0.6839175,
+        "mean_change": 0.20353300000000005
+      },
+      "self_esteem": {
+        "initial_mean": 0.4960475,
+        "final_mean": 0.3385475,
+        "mean_change": -0.1575
+      },
+      "trust": {
+        "initial_mean": 0.7163105000000001,
+        "final_mean": 0.5763105,
+        "mean_change": -0.14
+      },
+      "belonging": {
+        "initial_mean": 0.7740465,
+        "final_mean": 0.6753175,
+        "mean_change": -0.09872899999999996
+      }
+    },
+    "daily_trajectory": [
+      {
+        "day": 1,
+        "exposed_count": 2,
+        "new_reach": 2,
+        "share_count": 2,
+        "correct_count": 0,
+        "ignore_count": 0,
+        "loneliness": 0.369933,
+        "stress": 0.51164,
+        "self_esteem": 0.585334,
+        "trust": 0.562156,
+        "target_loneliness": 0.2063145,
+        "target_stress": 0.5160374999999999,
+        "target_self_esteem": 0.4960475,
+        "target_trust": 0.7163105000000001
+      },
+      {
+        "day": 2,
+        "exposed_count": 10,
+        "new_reach": 8,
+        "share_count": 5,
+        "correct_count": 3,
+        "ignore_count": 2,
+        "loneliness": 0.376733,
+        "stress": 0.46757,
+        "self_esteem": 0.576334,
+        "trust": 0.547756,
+        "target_loneliness": 0.2463145,
+        "target_stress": 0.543232,
+        "target_self_esteem": 0.4510475,
+        "target_trust": 0.6763105
+      },
+      {
+        "day": 3,
+        "exposed_count": 10,
+        "new_reach": 0,
+        "share_count": 1,
+        "correct_count": 3,
+        "ignore_count": 6,
+        "loneliness": 0.382933,
+        "stress": 0.522633,
+        "self_esteem": 0.567333,
+        "trust": 0.534956,
+        "target_loneliness": 0.2863145,
+        "target_stress": 0.6344845,
+        "target_self_esteem": 0.4060475,
+        "target_trust": 0.6363105
+      },
+      {
+        "day": 4,
+        "exposed_count": 5,
+        "new_reach": 0,
+        "share_count": 3,
+        "correct_count": 2,
+        "ignore_count": 0,
+        "loneliness": 0.386333,
+        "stress": 0.529505,
+        "self_esteem": 0.562833,
+        "trust": 0.528956,
+        "target_loneliness": 0.3063145,
+        "target_stress": 0.642258,
+        "target_self_esteem": 0.3835475,
+        "target_trust": 0.6163105
+      },
+      {
+        "day": 5,
+        "exposed_count": 10,
+        "new_reach": 0,
+        "share_count": 3,
+        "correct_count": 5,
+        "ignore_count": 2,
+        "loneliness": 0.391933,
+        "stress": 0.526959,
+        "self_esteem": 0.553833,
+        "trust": 0.517756,
+        "target_loneliness": 0.34631449999999997,
+        "target_stress": 0.6839175,
+        "target_self_esteem": 0.3385475,
+        "target_trust": 0.5763105
+      }
+    ],
+    "student_trajectories": {
+      "s000": [
+        {
+          "day": 1,
+          "loneliness": 0.542625,
+          "stress": 0.651277,
+          "self_esteem": 0.637542,
+          "trust": 0.379222,
+          "belonging": 0.379134
+        },
+        {
+          "day": 2,
+          "loneliness": 0.542625,
+          "stress": 0.612961,
+          "self_esteem": 0.637542,
+          "trust": 0.367222,
+          "belonging": 0.380997
+        },
+        {
+          "day": 3,
+          "loneliness": 0.536625,
+          "stress": 0.654829,
+          "self_esteem": 0.637542,
+          "trust": 0.371222,
+          "belonging": 0.382854
+        },
+        {
+          "day": 4,
+          "loneliness": 0.536625,
+          "stress": 0.646476,
+          "self_esteem": 0.637542,
+          "trust": 0.371222,
+          "belonging": 0.384705
+        },
+        {
+          "day": 5,
+          "loneliness": 0.530625,
+          "stress": 0.530428,
+          "self_esteem": 0.637542,
+          "trust": 0.375222,
+          "belonging": 0.386551
+        }
+      ],
+      "s001": [
+        {
+          "day": 1,
+          "loneliness": 0.45428,
+          "stress": 0.596828,
+          "self_esteem": 0.75612,
+          "trust": 0.671147,
+          "belonging": 0.269972
+        },
+        {
+          "day": 2,
+          "loneliness": 0.45428,
+          "stress": 0.574191,
+          "self_esteem": 0.75612,
+          "trust": 0.659147,
+          "belonging": 0.272162
+        },
+        {
+          "day": 3,
+          "loneliness": 0.44828,
+          "stress": 0.629387,
+          "self_esteem": 0.75612,
+          "trust": 0.663147,
+          "belonging": 0.274346
+        },
+        {
+          "day": 4,
+          "loneliness": 0.44828,
+          "stress": 0.632362,
+          "self_esteem": 0.75612,
+          "trust": 0.663147,
+          "belonging": 0.276523
+        },
+        {
+          "day": 5,
+          "loneliness": 0.44828,
+          "stress": 0.609743,
+          "self_esteem": 0.75612,
+          "trust": 0.651147,
+          "belonging": 0.278693
+        }
+      ],
+      "s002": [
+        {
+          "day": 1,
+          "loneliness": 0.401842,
+          "stress": 0.457991,
+          "self_esteem": 0.464951,
+          "trust": 0.74047,
+          "belonging": 0.258039
+        },
+        {
+          "day": 2,
+          "loneliness": 0.395842,
+          "stress": 0.449092,
+          "self_esteem": 0.464951,
+          "trust": 0.74447,
+          "belonging": 0.254039
+        },
+        {
+          "day": 3,
+          "loneliness": 0.389842,
+          "stress": 0.522765,
+          "self_esteem": 0.464951,
+          "trust": 0.74847,
+          "belonging": 0.250039
+        },
+        {
+          "day": 4,
+          "loneliness": 0.389842,
+          "stress": 0.541446,
+          "self_esteem": 0.464951,
+          "trust": 0.74847,
+          "belonging": 0.261788
+        },
+        {
+          "day": 5,
+          "loneliness": 0.383842,
+          "stress": 0.558376,
+          "self_esteem": 0.464951,
+          "trust": 0.75247,
+          "belonging": 0.273243
+        }
+      ],
+      "s003": [
+        {
+          "day": 1,
+          "loneliness": 0.281362,
+          "stress": 0.417673,
+          "self_esteem": 0.726647,
+          "trust": 0.435485,
+          "belonging": 0.557139
+        },
+        {
+          "day": 2,
+          "loneliness": 0.275362,
+          "stress": 0.307226,
+          "self_esteem": 0.726647,
+          "trust": 0.439485,
+          "belonging": 0.558468
+        },
+        {
+          "day": 3,
+          "loneliness": 0.275362,
+          "stress": 0.379583,
+          "self_esteem": 0.726647,
+          "trust": 0.427485,
+          "belonging": 0.559793
+        },
+        {
+          "day": 4,
+          "loneliness": 0.275362,
+          "stress": 0.403945,
+          "self_esteem": 0.726647,
+          "trust": 0.415485,
+          "belonging": 0.561114
+        },
+        {
+          "day": 5,
+          "loneliness": 0.275362,
+          "stress": 0.425705,
+          "self_esteem": 0.726647,
+          "trust": 0.403485,
+          "belonging": 0.562431
+        }
+      ],
+      "s004": [
+        {
+          "day": 1,
+          "loneliness": 0.17149,
+          "stress": 0.480753,
+          "self_esteem": 0.513497,
+          "trust": 0.769379,
+          "belonging": 0.770457
+        },
+        {
+          "day": 2,
+          "loneliness": 0.21149,
+          "stress": 0.512283,
+          "self_esteem": 0.468497,
+          "trust": 0.729379,
+          "belonging": 0.741972
+        },
+        {
+          "day": 3,
+          "loneliness": 0.25149,
+          "stress": 0.620321,
+          "self_esteem": 0.423497,
+          "trust": 0.689379,
+          "belonging": 0.707851
+        },
+        {
+          "day": 4,
+          "loneliness": 0.26749,
+          "stress": 0.640162,
+          "self_esteem": 0.405497,
+          "trust": 0.673379,
+          "belonging": 0.702052
+        },
+        {
+          "day": 5,
+          "loneliness": 0.30749,
+          "stress": 0.686129,
+          "self_esteem": 0.360497,
+          "trust": 0.633379,
+          "belonging": 0.675477
+        }
+      ],
+      "s005": [
+        {
+          "day": 1,
+          "loneliness": 0.23567,
+          "stress": 0.549798,
+          "self_esteem": 0.740155,
+          "trust": 0.684137,
+          "belonging": 0.59906
+        },
+        {
+          "day": 2,
+          "loneliness": 0.23567,
+          "stress": 0.503927,
+          "self_esteem": 0.740155,
+          "trust": 0.672137,
+          "belonging": 0.600263
+        },
+        {
+          "day": 3,
+          "loneliness": 0.23567,
+          "stress": 0.560624,
+          "self_esteem": 0.740155,
+          "trust": 0.660137,
+          "belonging": 0.601462
+        },
+        {
+          "day": 4,
+          "loneliness": 0.22967,
+          "stress": 0.564875,
+          "self_esteem": 0.740155,
+          "trust": 0.664137,
+          "belonging": 0.602658
+        },
+        {
+          "day": 5,
+          "loneliness": 0.22367,
+          "stress": 0.543341,
+          "self_esteem": 0.740155,
+          "trust": 0.668137,
+          "belonging": 0.60385
+        }
+      ],
+      "s006": [
+        {
+          "day": 1,
+          "loneliness": 0.470202,
+          "stress": 0.326895,
+          "self_esteem": 0.644155,
+          "trust": 0.385721,
+          "belonging": 0.453294
+        },
+        {
+          "day": 2,
+          "loneliness": 0.470202,
+          "stress": 0.235554,
+          "self_esteem": 0.644155,
+          "trust": 0.373721,
+          "belonging": 0.454934
+        },
+        {
+          "day": 3,
+          "loneliness": 0.470202,
+          "stress": 0.324151,
+          "self_esteem": 0.644155,
+          "trust": 0.361721,
+          "belonging": 0.470155
+        },
+        {
+          "day": 4,
+          "loneliness": 0.470202,
+          "stress": 0.348717,
+          "self_esteem": 0.644155,
+          "trust": 0.361721,
+          "belonging": 0.471745
+        },
+        {
+          "day": 5,
+          "loneliness": 0.464202,
+          "stress": 0.37065,
+          "self_esteem": 0.644155,
+          "trust": 0.365721,
+          "belonging": 0.47333
+        }
+      ],
+      "s007": [
+        {
+          "day": 1,
+          "loneliness": 0.436707,
+          "stress": 0.521567,
+          "self_esteem": 0.470036,
+          "trust": 0.378673,
+          "belonging": 0.459375
+        },
+        {
+          "day": 2,
+          "loneliness": 0.436707,
+          "stress": 0.38494,
+          "self_esteem": 0.470036,
+          "trust": 0.366673,
+          "belonging": 0.455375
+        },
+        {
+          "day": 3,
+          "loneliness": 0.436707,
+          "stress": 0.435044,
+          "self_esteem": 0.470036,
+          "trust": 0.354673,
+          "belonging": 0.448375
+        },
+        {
+          "day": 4,
+          "loneliness": 0.436707,
+          "stress": 0.440491,
+          "self_esteem": 0.470036,
+          "trust": 0.342673,
+          "belonging": 0.444375
+        },
+        {
+          "day": 5,
+          "loneliness": 0.436707,
+          "stress": 0.439373,
+          "self_esteem": 0.470036,
+          "trust": 0.330673,
+          "belonging": 0.451266
+        }
+      ],
+      "s008": [
+        {
+          "day": 1,
+          "loneliness": 0.464012,
+          "stress": 0.562297,
+          "self_esteem": 0.421634,
+          "trust": 0.514081,
+          "belonging": 0.338002
+        },
+        {
+          "day": 2,
+          "loneliness": 0.464012,
+          "stress": 0.521349,
+          "self_esteem": 0.421634,
+          "trust": 0.502081,
+          "belonging": 0.334002
+        },
+        {
+          "day": 3,
+          "loneliness": 0.464012,
+          "stress": 0.45098,
+          "self_esteem": 0.421634,
+          "trust": 0.490081,
+          "belonging": 0.330002
+        },
+        {
+          "day": 4,
+          "loneliness": 0.464012,
+          "stress": 0.432225,
+          "self_esteem": 0.421634,
+          "trust": 0.490081,
+          "belonging": 0.323002
+        },
+        {
+          "day": 5,
+          "loneliness": 0.464012,
+          "stress": 0.424136,
+          "self_esteem": 0.421634,
+          "trust": 0.478081,
+          "belonging": 0.319002
+        }
+      ],
+      "s009": [
+        {
+          "day": 1,
+          "loneliness": 0.241139,
+          "stress": 0.551322,
+          "self_esteem": 0.478598,
+          "trust": 0.663242,
+          "belonging": 0.790255
+        },
+        {
+          "day": 2,
+          "loneliness": 0.281139,
+          "stress": 0.574181,
+          "self_esteem": 0.433598,
+          "trust": 0.623242,
+          "belonging": 0.755989
+        },
+        {
+          "day": 3,
+          "loneliness": 0.321139,
+          "stress": 0.648648,
+          "self_esteem": 0.388598,
+          "trust": 0.583242,
+          "belonging": 0.721826
+        },
+        {
+          "day": 4,
+          "loneliness": 0.345139,
+          "stress": 0.644354,
+          "self_esteem": 0.361598,
+          "trust": 0.559242,
+          "belonging": 0.701724
+        },
+        {
+          "day": 5,
+          "loneliness": 0.385139,
+          "stress": 0.681706,
+          "self_esteem": 0.316598,
+          "trust": 0.519242,
+          "belonging": 0.675158
+        }
+      ]
+    },
+    "interpretation": "anonymous synthetic rumor and model-internal loneliness and perceived stress; not UCLA-8 or PSS-10 scores"
+  },
+  "requested_rate": 0.5,
+  "stress_change_distribution": {
+    "min": -0.135677,
+    "mean": 0.05063650000000001,
+    "max": 0.24613000000000002
+  },
+  "mood_distribution": {
+    "min": 0.448293,
+    "mean": 0.5311343,
+    "max": 0.621641
+  },
+  "follow_up_total": 0,
+  "staff_shift_count": 10,
+  "available_slots_total": 15,
+  "support_process": {
+    "version": "support-process-v1",
+    "status": "available",
+    "notes": [
+      "阶段人数按独立学生统计，机会和服务可用人数以实际记录为依据。",
+      "等待天数按模拟日期差计算；期末仍等待的时长截至观察结束，后续结果尚未知。",
+      "选择其他行动只描述当次决策，不能据此推断拒绝服务的动机。",
+      "接受支持与服务完成在当前机制中由同一行动结算，未单独建模预约后的服务过程。",
+      "部分决策缺少可选行动记录，求助机会人数为已记录范围内的统计；规则单时段没有显式可选菜单。",
+      "服务可用指该决策时段开放、已轮到本人且有余量；日表名额为排班和政策上限，服务关闭日亦可能有排班。"
+    ],
+    "population": 10,
+    "days": 5,
+    "coverage": {
+      "observed_decisions": 50,
+      "expected_decisions": 50,
+      "snapshot_decisions": 50,
+      "menu_decisions": 0,
+      "service_checks": 6,
+      "source": "recorded_observations"
+    },
+    "stages": [
+      {
+        "id": "request_opportunity",
+        "label": "记录到求助可选机会",
+        "count": null,
+        "denominator": 10,
+        "denominator_label": "全体学生",
+        "rate": null
+      },
+      {
+        "id": "requested",
+        "label": "成功提交求助",
+        "count": 5,
+        "denominator": 10,
+        "denominator_label": "全体学生",
+        "rate": 0.5
+      },
+      {
+        "id": "queued",
+        "label": "进入等待队列",
+        "count": 5,
+        "denominator": 5,
+        "denominator_label": "成功提交求助的学生",
+        "rate": 1.0
+      },
+      {
+        "id": "service_available",
+        "label": "等待时具备可接受服务条件",
+        "count": 5,
+        "denominator": 5,
+        "denominator_label": "成功提交求助的学生",
+        "rate": 1.0
+      },
+      {
+        "id": "accept_selected",
+        "label": "选择或尝试接受支持",
+        "count": 5,
+        "denominator": 5,
+        "denominator_label": "成功提交求助的学生",
+        "rate": 1.0
+      },
+      {
+        "id": "completed",
+        "label": "服务完成",
+        "count": 5,
+        "denominator": 5,
+        "denominator_label": "成功提交求助的学生",
+        "rate": 1.0
+      }
+    ],
+    "metrics": {
+      "requested_rate": 0.5,
+      "supported_rate": 0.5,
+      "supported_among_requested": 1.0,
+      "pending_count": 0,
+      "parse_fallback_decisions": 0,
+      "completed_wait_mean": 1.2,
+      "pending_wait_mean": null,
+      "pending_wait_max": null
+    },
+    "daily": [
+      {
+        "day": 1,
+        "requested": 4,
+        "completed": 0,
+        "pending": 4,
+        "available_slots": 3,
+        "used_slots": 0
+      },
+      {
+        "day": 2,
+        "requested": 0,
+        "completed": 3,
+        "pending": 1,
+        "available_slots": 3,
+        "used_slots": 3
+      },
+      {
+        "day": 3,
+        "requested": 0,
+        "completed": 1,
+        "pending": 0,
+        "available_slots": 3,
+        "used_slots": 1
+      },
+      {
+        "day": 4,
+        "requested": 1,
+        "completed": 0,
+        "pending": 1,
+        "available_slots": 3,
+        "used_slots": 0
+      },
+      {
+        "day": 5,
+        "requested": 0,
+        "completed": 1,
+        "pending": 0,
+        "available_slots": 3,
+        "used_slots": 1
+      }
+    ],
+    "waiting_reasons": [
+      {
+        "code": "already_supported",
+        "label": "此前已经获得支持",
+        "count": 5,
+        "unit": "次尝试",
+        "actors": [
+          "s003",
+          "s006",
+          "s007",
+          "s008"
+        ]
+      },
+      {
+        "code": "capacity_full",
+        "label": "服务名额已用完",
+        "count": 1,
+        "unit": "次决策",
+        "actors": [
+          "s008"
+        ]
+      },
+      {
+        "code": "capacity_full",
+        "label": "服务名额已用完",
+        "count": 1,
+        "unit": "次尝试",
+        "actors": [
+          "s008"
+        ]
+      }
+    ],
+    "pending_students": []
+  },
+  "supported_rate": 0.5,
+  "low_connection_7d_rate": 0.0,
+  "game_master": {
+    "mode": "off",
+    "network_calls": 0
+  },
+  "network_calls_total": 0
+}
